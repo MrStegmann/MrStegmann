@@ -1,6 +1,6 @@
 # Hi there! I'm Francisco Patrick Jiménez Stegmann 👋
 
-### **Software Developer**
+### **Software Developer & AI Engineer**
 
 ---
 
@@ -14,7 +14,9 @@
 
 ## 🚀 About Me
 
-I am a passionate **Software Developer** with a strong focus on full-stack web and mobile development, robust backend architectures, and modern AI engineering. I specialize in designing scalable, clean, and maintainable systems utilizing modern best practices (such as Hexagonal Architecture, Domain-Driven Design, and Spec-Driven Development).
+I am a passionate **Software Developer & AI Engineer** specializing in full-stack web and mobile development, scalable backend architectures, data pipelines, and production-grade Agentic AI systems. 
+
+With a strong foundation in software engineering best practices—including **Hexagonal Architecture**, **Domain-Driven Design (DDD)**, and **Spec-Driven Development (SDD)**—I focus on building resilient, observable, and maintainable software. Recently completed the **AI Engineering Program at 4Geeks Academy Spain**, mastering the design and deployment of autonomous AI agents, RAG systems, asynchronous processing, and secure AI applications.
 
 ---
 
@@ -22,21 +24,34 @@ I am a passionate **Software Developer** with a strong focus on full-stack web a
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages & Frontend** | Python, TypeScript, JavaScript, Java (Java SE), Lua, HTML5, CSS3, Tailwind CSS, Next.js, React.js, Vue.js, React Native, Twig, Zustand |
-| **Backend & Architecture** | Node.js, Express.js, NestJS, Spring Boot, FastAPI, REST APIs, GraphQL, MVC Patterns, Layered Architecture, Hexagonal Architecture, DDD |
-| **AI & Agentic Engineering** | AI Agents, Agent Loops, LangGraph, OpenClaw, MCP, RAG, Prompt & Context Engineering, LLMs, Spec-Driven Development (SDD) |
-| **Databases & Persistence** | PostgreSQL, MySQL, MariaDB, MongoDB, Supabase, SQLite, Redis, Hibernate, Mongoose, JDBC |
-| **DevOps & Systems** | Docker, Nginx, Debian (Linux), Git, GitHub, CI/CD, EAS (Expo), Maven, Postman, Lighthouse, DevTools |
+| **Languages & Frontend** | Python, TypeScript, JavaScript, Java (Java SE), Lua, HTML5, CSS3, Tailwind CSS, Next.js, React.js, Vue.js, React Native, Electron, Twig, Zustand |
+| **Backend & Architecture** | Node.js, Express.js, NestJS, Spring Boot, FastAPI, Pydantic, REST APIs, Swagger/OpenAPI, WebSockets, SSE, Async Processing, Celery, Prefect (ETL), SQS, Cronjobs, Hexagonal Architecture, Layered Architecture, DDD |
+| **AI & Agentic Engineering** | AI Agents, Agent Loops, Agentic Workflows, LangGraph, OpenClaw, Model Context Protocol (MCP), RAG, Models Training, Context & Prompt Engineering, Memory Architectures, Secure AI Applications, Spec-Driven Development (SDD) |
+| **Databases & Persistence** | PostgreSQL, MySQL, MariaDB, MongoDB, Supabase, SQLite, TinyDB, Redis, Hibernate / JPA, Drizzle ORM, Mongoose, Flyway, JDBC |
+| **DevOps, Security & Telemetry** | Docker, Nginx, Debian (Linux), Git, GitHub, CI/CD, JWT Auth, Application Telemetry, EAS (Expo), Maven, uv, Jest, Postman, Lighthouse |
 
 ---
 
-## 🛠️ Featured Project
+## 🛠️ Featured Projects
 
-### **[Basket Club Manager (bcmApp)](https://github.com/MrStegmann/bcmApp)**
-*Cross-platform mobile application and backend ecosystem for grassroots basketball club management.*
-- **Frontend / Mobile:** React Native, Expo, NativeWind (Tailwind CSS), TypeScript, Zustand, SQLite (offline-first local persistence).
-- **Problem & Solution:** Eliminates fragmented spreadsheets and paper records by centralizing club operations, scheduling, attendance tracking, and tactical planning into a robust, offline-capable mobile and server solution.
+### **[Basket Club Manager — Full-Stack Ecosystem](https://github.com/MrStegmann)**
+*Comprehensive mobile application and backend server designed for grassroots basketball club management.*
+- **Mobile App ([bcmApp](https://github.com/MrStegmann/bcmApp)):** Built with **React Native, Expo, TypeScript, Tailwind CSS (NativeWind), Zustand, SQLite, and Drizzle ORM**. Features an offline-first architecture enabling live courtside game tracking, roster administration, and box-score sharing without internet connectivity.
+- **Backend API ([bcmServer](https://github.com/MrStegmann/bcmServer)):** Built with **Java, Spring Boot, PostgreSQL, Flyway, OpenAPI, and JWT**. Implements **Hexagonal Architecture**, stateless security, quarter-by-quarter live scoreboards, and granular box-score analytics (PIR).
 
+### **TrackFlow** *(AI Engineering Capstone Project)*
+*Intelligent workflow and tracking system developed as the final project for the 4Geeks Academy AI Engineering program.*
+- Integrates agentic workflows, structured data pipelines, and real-time processing to automate tracking and operational decision-making.
+
+---
+
+## 🎓 Certifications & Continuous Learning
+
+- **AI Engineering Program** — *4Geeks Academy Spain (2026)*
+  - *Specialized modules completed in:* **Agentic Engineering**, **Agentic Workflows**, **Models Training & RAG**, **Secure AI Applications**, **Implementing Data Pipelines**, **Application Telemetry**, **Asynchronous Processing & Offloading**, **Real-Time Communication**, **Architecture Optimization**, **Managing Relational Databases with FastAPI**, **Container Applications with Docker**, **Authentication in Web Applications**, **Personal Assistants with OpenClaw**, and **Coding with AI Agents**.
+- **Oracle Certified Foundations Associate, Java** — *Oracle University (2025)*
+- **Programa tu Futuro: 3ª Edición Back-End Java (460h)** — *Fundación Accenture, Oracle & ManpowerGroup (2025)*
+- **Modern JavaScript: Definitive Guide (+20 Projects)** — *Udemy (2024)*
 
 ---
 
