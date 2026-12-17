@@ -1,6 +1,6 @@
 # Hi there! I'm Francisco Patrick Jiménez Stegmann 👋
 
-### **Software Developer & AI Engineer**
+### **Software & AI Engineer**
 
 ---
 
