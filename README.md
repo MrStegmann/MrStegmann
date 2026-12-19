@@ -34,12 +34,12 @@ With a strong foundation in software engineering best practices—including **He
 
 ## 🛠️ Featured Projects
 
-### **[Basket Club Manager — Full-Stack Ecosystem](https://github.com/MrStegmann)**
+### **[Software Developer - Basket Club Manager](https://github.com/MrStegmann/bcmApp)**
 *Comprehensive mobile application and backend server designed for grassroots basketball club management.*
-- **Mobile App ([bcmApp](https://github.com/MrStegmann/bcmApp)):** Built with **React Native, Expo, TypeScript, Tailwind CSS (NativeWind), Zustand, SQLite, and Drizzle ORM**. Features an offline-first architecture enabling live courtside game tracking, roster administration, and box-score sharing without internet connectivity.
-- **Backend API ([bcmServer](https://github.com/MrStegmann/bcmServer)):** Built with **Java, Spring Boot, PostgreSQL, Flyway, OpenAPI, and JWT**. Implements **Hexagonal Architecture**, stateless security, quarter-by-quarter live scoreboards, and granular box-score analytics (PIR).
+- **Mobile App (`app/`):** Built with **React Native, Expo, TypeScript, Tailwind CSS (NativeWind), Zustand, SQLite, and Drizzle ORM**. Features an offline-first architecture enabling live courtside game tracking, roster administration, and box-score sharing without internet connectivity.
+- **Backend API (`services/`):** Built with **Java, Spring Boot, PostgreSQL, Flyway, OpenAPI, and JWT**. Implements **Hexagonal Architecture**, stateless security, quarter-by-quarter live scoreboards, and granular box-score analytics (PIR).
 
-### **TrackFlow** *(AI Engineering Capstone Project)*
+### **[AI Engineer - TrackFlow](https://github.com/MrStegmann/trackflow-ai-monorepo)**
 *Intelligent workflow and tracking system developed as the final project for the 4Geeks Academy AI Engineering program.*
 - Integrates agentic workflows, structured data pipelines, and real-time processing to automate tracking and operational decision-making.
 
