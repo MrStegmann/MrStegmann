@@ -49,9 +49,9 @@ With a strong foundation in software engineering best practices—including **He
 
 - **AI Engineering Program** — *4Geeks Academy Spain (2026)*
   - *Specialized modules completed in:* **Agentic Engineering**, **Agentic Workflows**, **Models Training & RAG**, **Secure AI Applications**, **Implementing Data Pipelines**, **Application Telemetry**, **Asynchronous Processing & Offloading**, **Real-Time Communication**, **Architecture Optimization**, **Managing Relational Databases with FastAPI**, **Container Applications with Docker**, **Authentication in Web Applications**, **Personal Assistants with OpenClaw**, and **Coding with AI Agents**.
-- **Oracle Certified Foundations Associate, Java** — *Oracle University (2025)*
+- **Java Certified Foundations Associate** — *Oracle University (2025)*
 - **Programa tu Futuro: 3ª Edición Back-End Java (460h)** — *Fundación Accenture, Oracle & ManpowerGroup (2025)*
-- **Modern JavaScript: Definitive Guide (+20 Projects)** — *Udemy (2024)*
+- **Modern JavaScript: Definitive Guide (+20 Projects)** — *Udemy (2023)*
 
 ---
 
