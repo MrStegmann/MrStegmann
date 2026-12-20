@@ -43,7 +43,7 @@ With a strong foundation in software engineering best practices—including **He
 *Intelligent workflow and tracking system developed as the final project for the 4Geeks Academy AI Engineering program.*
 - Integrates agentic workflows, structured data pipelines, and real-time processing to automate tracking and operational decision-making.
 
-### **[AI Engineer - Mimir (Roleplay AI Assistant) - TrackFlow](https://github.com/MrStegmann/mimir_role_ai_assistant)** 
+### **[AI Engineer - Mimir (Roleplay AI Assistant)](https://github.com/MrStegmann/mimir_role_ai_assistant)** 
 *Conversational roleplay AI assistant for Discord players featuring mandatory hybrid RAG retrieval, local LLM generation, concurrency control, and operational observability.*
 - **Agent Service (`agent/`):** Built with **FastAPI, LangGraph, Qdrant (`BAAI/bge-m3`), MongoDB, and local Ollama**. Implements a rules/lore RAG subgraph with query rewriting, evidence gates, and faithfulness verification, alongside deterministic catalog/character sheet flows, FIFO concurrency control (`InferenceGate`), health checks, and structured JSON logging (`loguru`).
 - **Discord Bot (`discord/`):** Built with **`discord.py` v2.4+**. Provides slash commands for private threads (`/asistente`, `/ficha`, `/campana`, `/notas`), session-isolated history, guild/role/channel guards, and per-user rate limiting.
